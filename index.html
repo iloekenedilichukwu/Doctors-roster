@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Hospital Duty Roster</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1> Hospital Duty Roster</h1>
+    </header>
+
+    <main id="main-content">
+      <div id="dashboard">
+        <div class="stat-card">
+          <h3>Doctors</h3>
+
+          <p id="doctor-count">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Duty Dates</h3>
+
+          <p id="date-count">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Duty Assignments</h3>
+
+          <p id="assignment-count">0</p>
+        </div>
+      </div>
+
+      <div id="navigation">
+
+    <button id="show-doctors">
+
+        👨 Doctors
+
+    </button>
+
+
+    <button id="show-dates">
+
+        📅 Duty Dates
+
+    </button>
+
+
+    <button id="show-roster">
+
+        📋 Duty Roster
+
+    </button>
+
+</div>
+
+<section id="filter-section">
+
+    <h2>
+        Find Duty Team
+    </h2>
+
+    <div class="filter-group">
+
+        <div>
+
+            <label for="date-select">
+
+                Date
+
+            </label>
+
+            <select id="date-select"></select>
+
+        </div>
+
+
+        <div>
+
+            <label for="department-select">
+
+                Department
+
+            </label>
+
+            <select id="department-select">
+
+                <option value="Medicine">
+                    Medicine
+                </option>
+
+                <option value="Surgery">
+                    Surgery
+                </option>
+
+                <option value="Paediatrics">
+                    Paediatrics
+                </option>
+
+                <option value="Obstetrics & Gynaecology">
+                    Obstetrics & Gynaecology
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button id="show-duty">
+
+            Show Duty
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<section id="result-section">
+
+    <h2>
+        Duty Team
+    </h2>
+
+    <div id="result"></div>
+
+</section>
+
+      <section id="doctors-section">
+        <h2>Doctors</h2>
+
+        <p id="status">Loading doctors...</p>
+
+        <div id="doctorList"></div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

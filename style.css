@@ -1,0 +1,580 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f4f7fb;
+
+    color:#222;
+
+    line-height:1.6;
+}
+
+
+   /* HEADER */
+
+header{
+
+    background:#0f4c81;
+
+    color:white;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+
+}
+
+header h1{
+
+    font-size:2rem;
+
+}
+
+
+   /* MAIN CONTENT */
+
+#main-content{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:30px auto;
+
+}
+
+
+   /* SECTIONS */
+
+section{
+
+    background:white;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+
+}
+
+section h2{
+
+    margin-bottom:15px;
+
+    color:#0f4c81;
+
+}
+
+
+
+   /* STATUS TEXT */
+
+
+#status,
+#duty-status,
+#roster-status{
+
+    margin-bottom:20px;
+
+    font-weight:bold;
+
+    color:#1b5e20;
+
+}
+
+/* ===========================
+   DOCTOR GRID
+=========================== */
+
+#doctorList{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(260px,1fr));
+
+    gap:20px;
+
+}
+
+
+/* DOCTOR CARD */
+
+.doctor-card{
+
+    background:white;
+
+    border-left:6px solid #0f4c81;
+
+    padding:18px;
+
+    border-radius:10px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.doctor-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.doctor-card h3{
+
+    color:#0f4c81;
+
+    margin-bottom:10px;
+
+}
+
+.doctor-card p{
+
+    margin-bottom:8px;
+
+}
+
+/* 
+   DUTY DATES GRID
+ */
+
+#duty-date-list{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+
+/* 
+   DUTY DATE CARD
+ */
+
+.duty-date-card{
+
+    background:white;
+
+    border-top:6px solid #2e7d32;
+
+    padding:18px;
+
+    border-radius:10px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    text-align:center;
+
+}
+
+.duty-date-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.duty-date-card h3{
+
+    color:#2e7d32;
+
+    margin-bottom:10px;
+
+}
+
+.duty-date-card p{
+
+    margin-bottom:6px;
+
+}
+
+/* 
+   DUTY ROSTER GRID
+ */
+
+#roster-list{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(320px,1fr));
+
+    gap:20px;
+
+}
+
+
+/* 
+   DUTY ROSTER CARD
+ */
+
+.roster-card{
+
+    background:white;
+
+    border-left:6px solid #e67e22;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.roster-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.roster-card h3{
+
+    color:#e67e22;
+
+    margin-bottom:10px;
+
+}
+
+.roster-card h4{
+
+    color:#0f4c81;
+
+    margin-bottom:15px;
+
+}
+
+.roster-card ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.roster-card li{
+
+    padding:8px;
+
+    margin-bottom:8px;
+
+    background:#f8f8f8;
+
+    border-radius:6px;
+
+}
+
+/* 
+   DASHBOARD
+ */
+
+#dashboard{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+
+.stat-card{
+
+    background:#0f4c81;
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+
+.stat-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+.stat-card h3{
+
+    margin-bottom:15px;
+
+    font-size:1.1rem;
+
+}
+
+
+.stat-card p{
+
+    font-size:2.3rem;
+
+    font-weight:bold;
+
+}
+
+/* 
+   NAVIGATION
+ */
+
+#navigation{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+    flex-wrap:wrap;
+
+}
+
+
+#navigation button{
+
+    background:#0f4c81;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:.3s;
+
+}
+
+
+#navigation button:hover{
+
+    background:#1565a8;
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ===========================
+   FILTER SECTION
+=========================== */
+
+#filter-section,
+#result-section{
+
+    margin-bottom:30px;
+
+}
+
+.filter-group{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    align-items:end;
+
+}
+
+.filter-group div{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.filter-group label{
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.filter-group select{
+
+    padding:10px;
+
+    min-width:220px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+}
+
+#show-duty{
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#0f4c81;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+}
+
+#show-duty:hover{
+
+    background:#1565a8;
+
+}
+
+#result{
+
+    margin-top:20px;
+
+}
+
+/* Hide development sections */
+
+#doctors-section,
+#duty-section,
+#roster-section{
+
+    display:none;
+
+}
+
+/* 
+   DUTY RESULT
+ */
+
+.duty-header{
+
+    margin-bottom:25px;
+
+}
+
+.duty-header h2{
+
+    color:#0f4c81;
+
+    margin-bottom:8px;
+
+}
+
+.duty-header p{
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+
+/* Team Layout */
+
+.duty-team{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap:18px;
+
+}
+
+
+/* Individual Doctor */
+
+.duty-member{
+
+    background:white;
+
+    border-left:6px solid #0f4c81;
+
+    border-radius:10px;
+
+    padding:18px;
+
+    box-shadow:
+        0 3px 8px
+        rgba(0,0,0,.08);
+
+    transition:.2s;
+
+}
+
+.duty-member:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.duty-member h4{
+
+    color:#0f4c81;
+
+    margin-bottom:10px;
+
+}
+
+.duty-member p{
+
+    font-size:16px;
+
+}
+
+#show-dates,
+#show-doctors,
+#show-roster{
+
+    display:none;
+
+}
